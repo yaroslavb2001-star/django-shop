@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}Заказ оформлен{% endblock %}
+
+{% block content %}
+<div class="text-center py-5">
+    <h1 class="text-success">✅ Спасибо за заказ!</h1>
+    <p class="lead">Ваш заказ №{{ order.id }} успешно оформлен.</p>
+    <p>Мы свяжемся с вами в ближайшее время.</p>
+    <a href="{% url 'shop:product_list' %}" class="btn btn-primary">Вернуться в магазин</a>
+</div>
+{% endblock %}
